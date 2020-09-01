@@ -1,0 +1,1 @@
+This section will allow you to quickly change the color of the gallery elements that will not inherit styles from your theme. These elements include the numeric image set navigation, the thumbnail launch button and the My Favorites launch button.
